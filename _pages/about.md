@@ -34,12 +34,5 @@ I studied mathematics (specializing in probability theory) at Moscow State Unive
 I have enjoyed both coding up experiments and proving theorems.
 On that note, I admire the scientific method, and I have tried to treat mathematics as a particularly detail-oriented way to develop theories, following Vladimir Arnold's dictum that mathematics is a part of physics.
 
-If you are interested in jokes, please refer to my CV for the list of accomplishments.
-In my spare time, I enjoy making up hobbies no one would check I actually have.
-This includes hiking, cycling, swimming, traveling the world and meeting great people.
-Regarding pets, I endorse dogs (excluding very small angry dogs)
-but offer no comment about cats or rodents (including very small angry dogs).
-Just kidding.
-
 Please contact me by email [bs1624@princeton.edu](mailto:bs1624@princeton.edu)
 or [borshigida@gmail.com](mailto:borshigida@gmail.com) with any questions!
